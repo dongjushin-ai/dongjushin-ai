@@ -1,6 +1,6 @@
-# Dongju Shin
+# Dongju Shin (DockY)
 
-Math + AI @ University of Seoul · Seoul, South Korea
+Math + AI double major @ University of Seoul ('28) · exchange student in Germany · Seoul, South Korea
 
 I build AI products and developer tools, and I care about what happens after the demo: whether an agent is still running, whether a backtest is honest, and whether a real person can use the thing.
 
@@ -10,6 +10,7 @@ I build AI products and developer tools, and I care about what happens after the
 | --- | --- | --- |
 | [agent-control-tower](https://github.com/dongjushin-ai/agent-control-tower) | Dead-man's switch and dashboard for unattended AI agents. Tells you when one failed or silently stopped. [npm](https://www.npmjs.com/package/agent-control-tower) · [demo](https://dongjushin-ai.github.io/agent-control-tower/?demo) | Node.js |
 | [llm-lookahead-guard](https://github.com/dongjushin-ai/llm-lookahead-guard) | Linter that finds look-ahead leaks in LLM backtests. Offline, zero dependencies, CI-ready. [PyPI](https://pypi.org/project/llm-lookahead-guard/) | Python |
+| [herdr-pixel](https://github.com/dongjushin-ai/herdr-pixel) | Local pixel-art office that shows what each coding agent (Claude, Codex, Gemini, Grok) in [herdr](https://herdr.dev) is doing, and jumps to the one waiting for input. | Node.js |
 
 ## AI products
 
@@ -17,8 +18,7 @@ I build AI products and developer tools, and I care about what happens after the
 | --- | --- | --- |
 | [whowillsee](https://github.com/dongjushin-ai/whowillsee) | Simulates a chosen audience reading your slides and marks where they get stuck, misread, or lose trust. | Python |
 | [duck-library](https://github.com/dongjushin-ai/duck-library) | Paste job postings, get today's tasks. A private career planner for Korean college students. [Open](https://dongjushin-ai.github.io/duck-library/) | JavaScript |
-| [easy-order](https://github.com/dongjushin-ai/easy-order) | Accessible kiosk that replaces menu browsing with a few simple questions, using AI-assisted menu analysis, owner review, and a deterministic recommender. [Demo](https://easy-order-gamma.vercel.app/) | TypeScript, Vercel |
-| [easy-civic](https://github.com/dongjushin-ai/easy-civic) | Takes citizens from a plain question to the right official public-service page. [Demo](https://easy-civic.vercel.app/civic) | TypeScript, Vercel |
+| [easy-civic](https://github.com/dongjushin-ai/easy-civic) | Takes citizens from a plain question to the right official public-service page. Grew out of [easy-order](https://github.com/dongjushin-ai/easy-order), an accessible kiosk where AI drafts menu data, the owner reviews it, and a deterministic engine recommends. | TypeScript, Vercel |
 | [oneuluri](https://github.com/dongjushin-ai/oneuluri) | Plans a full date course from taste, budget, time, weather, and real travel routes. | Next.js, Supabase |
 
 ## Research
